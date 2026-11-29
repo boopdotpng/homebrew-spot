@@ -2,7 +2,7 @@
 # release.sh in boopdotpng/spot sets the version and sha256 below on each release.
 cask "spot" do
   version "2.3.1"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "809700b50a0bcfe1f293eeff7686645f0537a861eb5073af11dcda34c1628970"
 
   url "https://github.com/boopdotpng/spot/releases/download/v#{version}/spot-#{version}.zip"
   name "spot"
