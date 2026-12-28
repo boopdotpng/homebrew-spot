@@ -1,8 +1,8 @@
 # spot: a small Spotify player for the terminal, with a command line and the ⌥Space launcher.
 # release.sh in boopdotpng/spot sets the version and sha256 below on each release.
 cask "spot" do
-  version "2.3.1"
-  sha256 "809700b50a0bcfe1f293eeff7686645f0537a861eb5073af11dcda34c1628970"
+  version "2.5.0"
+  sha256 "f11ec70b2789e2f1fa301fc3cd99d5f2e7c362153e7a5bc27f4776286abeda87"
 
   url "https://github.com/boopdotpng/spot/releases/download/v#{version}/spot-#{version}.zip"
   name "spot"
